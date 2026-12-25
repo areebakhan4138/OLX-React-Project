@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import './Calculator.css';
+import { evaluateExpression } from '../utils/calcEngine';
 
 export default function Calculator() {
   const [display, setDisplay] = useState('0');
