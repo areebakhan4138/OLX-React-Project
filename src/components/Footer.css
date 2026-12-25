@@ -195,3 +195,47 @@
       grid-template-columns: 1fr;
     }
   }
+
+  @media (max-width: 480px) {
+    .olx-app-inner,
+    .olx-footer-links-inner,
+    .olx-footer-bottom-inner {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  
+    .olx-app-text h3 {
+      font-size: 18px;
+    }
+  
+    .olx-app-highlight {
+      font-size: 16px;
+    }
+  
+    .olx-app-mockup,
+    .olx-app-mockup img {
+      width: 100%;
+      max-width: 260px;
+      height: 105px;
+    }
+  
+    .olx-store-badges {
+      width: 100%;
+    }
+  
+    .store-badge {
+      flex: 1 1 100%;
+      min-width: 0;
+    }
+  
+    .google-pref-btn {
+      width: 100%;
+      justify-content: center;
+      font-size: 12px;
+    }
+  
+    .back-to-top-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }

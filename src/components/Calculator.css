@@ -359,3 +359,49 @@
     font-size: 34px;
   }
 }
+
+@media (max-width: 360px) {
+  .calc-page {
+    padding: 16px 10px;
+  }
+
+  .calc-top-bar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .calc-back-link,
+  .calc-theme-btn {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+
+  .calc-card {
+    padding: 14px;
+    border-radius: 20px;
+  }
+
+  .calc-screen {
+    padding: 14px 12px;
+    min-height: 88px;
+    margin-bottom: 14px;
+  }
+
+  .calc-display {
+    font-size: 28px;
+  }
+
+  .calc-buttons {
+    gap: 8px;
+  }
+
+  .btn {
+    height: 48px;
+    font-size: 16px;
+    border-radius: 12px;
+  }
+
+  .btn-equals {
+    font-size: 22px;
+  }
+}
