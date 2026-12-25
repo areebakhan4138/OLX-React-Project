@@ -262,7 +262,7 @@ function App() {
 
       <Footer />
 
-      {/* 👇 AGLI PIC KA CODE YAHAN IS COMMENT K NEECHE AAYEGA 👇 */}
+      
     </div>
   );
 }
