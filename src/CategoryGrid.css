@@ -1,0 +1,59 @@
+.olx-cat-section {
+    max-width: 1280px;
+    margin: 28px auto;
+    padding: 0 20px;
+  }
+  
+  .olx-cat-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+  
+  .olx-cat-card {
+    background: transparent;
+    border: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+  }
+  
+  .olx-cat-box {
+    width: 88px;
+    height: 88px;
+    border-radius: 12px;
+    background-color: #f2f4f5;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+    transition: transform 0.18s ease, background-color 0.18s ease;
+  }
+  
+  .olx-cat-card:hover .olx-cat-box {
+    transform: translateY(-3px);
+    background-color: #e7ecef;
+  }
+  
+  .olx-cat-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #002f34;
+    line-height: 1.25;
+    text-align: center;
+    max-width: 130px;
+  }
+  
+  @media (max-width: 1024px) {
+    .olx-cat-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .olx-cat-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }

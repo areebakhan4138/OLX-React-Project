@@ -1,0 +1,197 @@
+.olx-footer {
+    width: 100%;
+    margin-top: 40px;
+  }
+  
+  /* ===== 1. APP BANNER ===== */
+  .olx-app-banner {
+    background-color: #f7f8f9;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  
+  .olx-app-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  
+  .olx-app-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #002f34;
+    margin-bottom: 4px;
+  }
+  
+  .olx-app-highlight {
+    font-size: 22px;
+    font-weight: 700;
+    color: #3a77ff;
+  }
+  
+  .olx-app-mockup img {
+    height: 120px;
+    width: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #d8dfe0;
+    display: block;
+  }
+  
+  .olx-store-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .store-badge {
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    min-width: 112px;
+  }
+  
+  .store-small {
+    font-size: 9px;
+    opacity: 0.85;
+  }
+  
+  .store-big {
+    font-size: 13px;
+    font-weight: 700;
+  }
+  
+  /* ===== 2. FOOTER LINKS ===== */
+  .olx-footer-links-wrap {
+    background-color: #f2f4f5;
+    padding: 32px 0;
+  }
+  
+  .olx-footer-links-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) 1.5fr;
+    gap: 24px;
+  }
+  
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .footer-col h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #002f34;
+    margin-bottom: 6px;
+  }
+  
+  .footer-col a {
+    text-decoration: none;
+    color: #406367;
+    font-size: 13px;
+  }
+  
+  .footer-col a:hover {
+    color: #002f34;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  
+  .social-icons a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #002f34;
+    display: grid;
+    place-items: center;
+    color: #002f34;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  
+  .google-pref-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #ffffff;
+    color: #002f34;
+    border: 2px solid #fbbc05;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    width: fit-content;
+  }
+  
+  .g-icon {
+    color: #4285f4;
+    font-weight: 900;
+    font-size: 16px;
+  }
+  
+  .back-to-top-btn {
+    margin-top: 8px;
+    align-self: flex-end;
+    background-color: #ffffff;
+    color: #002f34;
+    border: 1px solid #002f34;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  /* ===== 3. BOTTOM COPYRIGHT BAR ===== */
+  .olx-footer-bottom {
+    background-color: #002f34;
+    color: #ffffff;
+    padding: 14px 0;
+  }
+  
+  .olx-footer-bottom-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  /* Mobile Responsive */
+  @media (max-width: 900px) {
+    .olx-footer-links-inner {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .back-to-top-btn {
+      align-self: flex-start;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .olx-footer-links-inner {
+      grid-template-columns: 1fr;
+    }
+  }

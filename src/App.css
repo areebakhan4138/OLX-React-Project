@@ -1,0 +1,319 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #002f34;
+}
+
+.olx-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ===== 1. TOP HEADER ===== */
+.top-header {
+  background-color: #f0f5ff;
+  border-bottom: 1px solid #e2e8f0;
+  padding-top: 8px;
+}
+
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.olx-logo-tab {
+  background-color: #ffffff;
+  padding: 8px 20px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.olx-logo-text {
+  font-size: 28px;
+  font-weight: 900;
+  color: #3a77ff;
+  letter-spacing: -1px;
+}
+
+.top-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #002f34;
+  font-weight: 700;
+  font-size: 15px;
+  padding-bottom: 8px;
+}
+
+.top-nav-item:hover {
+  color: #3a77ff;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 8px;
+}
+
+.login-link {
+  color: #002f34;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* + SELL Button with OLX Signature Border */
+.sell-btn {
+  border: none;
+  border-radius: 30px;
+  padding: 4px;
+  background: linear-gradient(90deg, #ffce32 0%, #23e5db 50%, #3a77ff 100%);
+  cursor: pointer;
+}
+
+.sell-btn-inner {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #002f34;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 6px 20px;
+  border-radius: 26px;
+}
+
+/* ===== 2. SEARCH SECTION ===== */
+.search-section {
+  background-color: #ffffff;
+  padding: 16px 0;
+  border-bottom: 1px solid #f2f4f5;
+}
+
+.search-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.location-box {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 0 12px;
+  width: 280px;
+  height: 48px;
+  background-color: #ffffff;
+}
+
+.pin-icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.location-select {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #002f34;
+  background: transparent;
+  cursor: pointer;
+}
+
+.search-input-box {
+  flex: 1;
+  display: flex;
+  height: 48px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 16px;
+  font-size: 15px;
+  color: #002f34;
+}
+
+.search-btn {
+  background-color: #002f34;
+  color: #ffffff;
+  border: none;
+  padding: 0 24px;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #00474f;
+}
+
+/* ===== 3. CATEGORIES BAR ===== */
+.categories-bar {
+  border-bottom: 1px solid #f2f4f5;
+  padding: 12px 0;
+}
+
+.categories-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.all-categories-btn {
+  background: none;
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+  color: #002f34;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.categories-inner a {
+  text-decoration: none;
+  color: #002f34;
+  font-size: 14px;
+}
+
+.categories-inner a:hover {
+  color: #00a49f;
+}
+
+/* ===== 4. BANNERS ===== */
+.main-content {
+  max-width: 1280px;
+  margin: 20px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.banner-wrapper {
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Bazaarfest Dark Banner */
+.bazaarfest-banner {
+  background: linear-gradient(90deg, #090d16 0%, #112a24 50%, #090d16 100%);
+  color: #ffffff;
+  padding: 36px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.bf-left {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.coca-cola-text {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.presents-text {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.bf-center {
+  text-align: center;
+}
+
+.bf-title {
+  color: #4ecdc4;
+  font-size: 28px;
+  letter-spacing: 2px;
+  margin-bottom: 4px;
+}
+
+.bf-date {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.bf-venue {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+.bf-right {
+  max-width: 260px;
+  font-size: 12px;
+  text-align: right;
+  opacity: 0.85;
+}
+
+/* Second Banner (One Dot Blue/Yellow) */
+.onedot-banner {
+  background: linear-gradient(120deg, #ffea00 0%, #00a8e8 15%, #0077b6 100%);
+  color: #ffffff;
+  padding: 36px 40px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.onedot-banner h2 {
+  color: #ffea00;
+  font-size: 32px;
+  font-style: italic;
+  letter-spacing: 2px;
+}
+
+.onedot-banner p {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 6px;
+}
