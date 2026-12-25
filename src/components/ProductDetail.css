@@ -1,0 +1,172 @@
+.pdp-wrap {
+    max-width: 1180px;
+    margin: 20px auto 48px;
+    padding: 0 16px;
+  }
+  
+  .pdp-breadcrumb {
+    font-size: 13px;
+    color: #4b5563;
+    margin-bottom: 14px;
+  }
+  
+  .pdp-breadcrumb a {
+    color: #002f34;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  
+  .pdp-layout {
+    display: grid;
+    grid-template-columns: 1.75fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  
+  .pdp-box,
+  .pdp-card {
+    background: #ffffff;
+    border: 1px solid #d8dee4;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .pdp-hero-img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  
+  .pdp-price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #002f34;
+    margin: 0 0 6px;
+  }
+  
+  .pdp-title {
+    font-size: 19px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 10px;
+  }
+  
+  .pdp-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+    color: #6b7280;
+  }
+  
+  .pdp-specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+  }
+  
+  .pdp-spec-label {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  
+  .pdp-spec-val {
+    font-size: 14px;
+    font-weight: 700;
+    color: #002f34;
+  }
+  
+  .pdp-seller-top {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  
+  .pdp-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    color: #002f34;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+  }
+  
+  .pdp-chat-btn {
+    width: 100%;
+    background: #002f34;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  
+  .pdp-phone-btn {
+    width: 100%;
+    background: #ffffff;
+    color: #002f34;
+    border: 1.5px solid #002f34;
+    border-radius: 4px;
+    padding: 11px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  .pdp-safety ul {
+    margin: 8px 0 0;
+    padding-left: 18px;
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 900px) {
+    .pdp-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 420px) {
+    .pdp-specs {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .pdp-wrap,
+.pdp-layout > div,
+.pdp-box,
+.pdp-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .pdp-wrap {
+    padding: 0 12px;
+  }
+
+  .pdp-hero-img {
+    max-height: 240px;
+  }
+
+  .pdp-price {
+    font-size: 22px;
+  }
+
+  .pdp-specs {
+    grid-template-columns: 1fr;
+  }
+}

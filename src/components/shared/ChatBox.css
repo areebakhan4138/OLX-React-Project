@@ -1,0 +1,197 @@
+.chat-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 47, 52, 0.35);
+    display: flex;
+    justify-content: flex-end;
+    z-index: 999;
+  }
+  
+  .chat-drawer {
+    width: 100%;
+    max-width: 420px;
+    height: 100%;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -8px 0 28px rgba(0, 0, 0, 0.18);
+  }
+  
+  .chat-header {
+    background: #002f34;
+    color: #ffffff;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .chat-seller-name {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  
+  .chat-status {
+    font-size: 12px;
+    color: #7ee787;
+    margin-top: 2px;
+  }
+  
+  .chat-close-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  
+  .chat-product-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    background: #f9fafb;
+  }
+  
+  .chat-product-bar img {
+    width: 58px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  
+  .chat-product-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #002f34;
+  }
+  
+  .chat-product-price {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+  }
+  
+  .chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #ffffff;
+  }
+  
+  .chat-bubble {
+    max-width: 82%;
+    padding: 10px 13px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+  
+  .chat-bubble.seller {
+    align-self: flex-start;
+    background: #f1f3f5;
+    color: #002f34;
+    border-bottom-left-radius: 2px;
+  }
+  
+  .chat-bubble.user {
+    align-self: flex-end;
+    background: #002f34;
+    color: #ffffff;
+    border-bottom-right-radius: 2px;
+  }
+  
+  .chat-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 14px;
+    border-top: 1px solid #e5e7eb;
+    background: #ffffff;
+  }
+  
+  .chat-chip {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #002f34;
+    font-size: 11.5px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  
+  .chat-chip:hover {
+    border-color: #002f34;
+    background: #f1f5f9;
+  }
+  
+  .chat-input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-top: 1px solid #e5e7eb;
+    background: #ffffff;
+  }
+  
+  .chat-input-row input {
+    flex: 1;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 9px 12px;
+    font-size: 13.5px;
+    outline: none;
+  }
+  
+  .chat-input-row input:focus {
+    border-color: #002f34;
+  }
+  
+  .chat-send-btn {
+    background: #002f34;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 520px) {
+    .chat-drawer {
+      max-width: 100%;
+    }
+  }
+
+  .chat-drawer {
+    height: 100dvh;
+    max-width: 100%;
+    min-width: 0;
+  }
+  
+  .chat-product-bar > div {
+    min-width: 0;
+  }
+  
+  .chat-product-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  @media (max-width: 520px) {
+    .chat-drawer {
+      width: 100vw;
+      max-width: 100vw;
+    }
+  
+    .chat-input-row input {
+      font-size: 16px;
+    }
+  }
